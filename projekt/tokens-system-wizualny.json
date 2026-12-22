@@ -1,0 +1,65 @@
+{
+  "name": "Ceramika z pasji",
+  "version": 2,
+  "color": {
+    "themes": [
+      {"id": "luki", "name": "A · Łuki"},
+      {"id": "prostokaty", "name": "B · Miękkie prostokąty"},
+      {"id": "kola", "name": "C · Koła"}
+    ],
+    "tokens": [
+      {"name": "bg", "value": "#fbf8f3", "usage": "Tło całej strony: bardzo jasny, ciepły beż."},
+      {"name": "surface", "value": "#ffffff", "usage": "Karty, formularz, sylwetki naczyń w kadrach-zaślepkach."},
+      {"name": "surface-alt", "value": "#eaf1f6", "usage": "Błękitne tło kadrów i sekcji. Tekst ink i ink-muted są na nim czytelne."},
+      {"name": "surface-rose", "value": "#f8e8e8", "usage": "Różowe tło kadrów i sekcji, na zmianę z surface-alt. Tekst ink i ink-muted są na nim czytelne."},
+      {"name": "ink", "value": "#263544", "usage": "Nagłówki i główny tekst na bg, surface, surface-alt i surface-rose."},
+      {"name": "ink-muted", "value": "#556270", "usage": "Tekst pomocniczy, podpisy prac, nieaktywne linki; min. 4.5:1 na wszystkich tłach jasnych."},
+      {"name": "primary", "value": "#3f6c8a", "usage": "Błękit: przyciski, nadtytuły, linki. Może być tekstem na każdym jasnym tle."},
+      {"name": "primary-ink", "value": "#ffffff", "usage": "Tekst na wypełnieniu primary (przycisk główny)."},
+      {"name": "primary-soft", "value": "#b9d0de", "usage": "Jasny błękit do dużych plam i dekoracji. Nigdy pod drobnym tekstem."},
+      {"name": "rose", "value": "#9c4f5b", "usage": "Głęboki róż: wyróżnione słowo w tytule, podpis, drobne akcenty tekstowe. Czytelny na jasnych tłach."},
+      {"name": "accent", "value": "#d99aa3", "usage": "Lekki róż do kropek, kresek i podkreśleń. Nie na tekst."},
+      {"name": "accent-soft", "value": "#f4dcdf", "usage": "Najdelikatniejszy róż: koła i plamy za zdjęciami."},
+      {"name": "line", "value": "#e6ddd0", "usage": "Cienkie linie: podział sekcji, obramowania pól i filtrów."}
+    ]
+  },
+  "type": {
+    "fonts": [],
+    "families": {
+      "serif": "\"Cormorant Garamond\", Cormorant, Georgia, serif",
+      "sans": "Jost, \"Helvetica Neue\", Arial, sans-serif"
+    },
+    "groups": [
+      {"name": "Nagłówki", "family": "serif", "styles": [
+        {"name": "display", "fontSize": "64px", "lineHeight": "68px", "fontWeight": 500, "letterSpacing": "-0.01em", "sample": "Nigdy nie jest za późno na glinę", "usage": "Jeden tytuł na stronie głównej."},
+        {"name": "heading-1", "fontSize": "46px", "lineHeight": "54px", "fontWeight": 500, "sample": "Moje prace", "usage": "Tytuły podstron i sekcji głównych."},
+        {"name": "heading-2", "fontSize": "34px", "lineHeight": "42px", "fontWeight": 500, "sample": "Praca konkursowa", "usage": "Tytuły sekcji wewnątrz podstrony, tytuł pracy konkursowej."},
+        {"name": "heading-3", "fontSize": "24px", "lineHeight": "30px", "fontWeight": 600, "sample": "Misa „Zatoka”", "usage": "Nazwy prac w galerii, nagłówki kart."}
+      ]},
+      {"name": "Tekst", "family": "sans", "styles": [
+        {"name": "lead", "fontSize": "21px", "lineHeight": "34px", "fontWeight": 400, "sample": "Pierwszy raz usiadłam przy kole garncarskim kilka lat temu.", "usage": "Akapit wprowadzający pod tytułem."},
+        {"name": "body", "fontSize": "18px", "lineHeight": "30px", "fontWeight": 400, "sample": "Każda praca powstaje powoli, w moim tempie.", "usage": "Zwykły tekst. Celowo duży, wygodny do czytania."},
+        {"name": "small", "fontSize": "15px", "lineHeight": "24px", "fontWeight": 400, "sample": "Kamionka, szkliwo własne, 2026", "usage": "Podpisy prac, dane kontaktowe, stopka."},
+        {"name": "label", "fontSize": "13px", "lineHeight": "18px", "fontWeight": 500, "letterSpacing": "0.16em", "sample": "CERAMIKA Z PASJI", "usage": "Nadtytuły sekcji, pisane wersalikami."}
+      ]}
+    ]
+  },
+  "spacing": {"tokens": [
+    {"name": "space-1", "value": "4px", "usage": "Odstęp ikony od tekstu."},
+    {"name": "space-2", "value": "8px", "usage": "Między etykietą a polem formularza."},
+    {"name": "space-3", "value": "16px", "usage": "Między akapitami, wewnątrz filtrów."},
+    {"name": "space-4", "value": "24px", "usage": "Odstępy w siatce galerii, wnętrze kart."},
+    {"name": "space-5", "value": "40px", "usage": "Między blokami wewnątrz sekcji."},
+    {"name": "space-6", "value": "64px", "usage": "Kolumny sekcji, marginesy boczne na komputerze."},
+    {"name": "space-7", "value": "104px", "usage": "Pionowy oddech między sekcjami strony."}
+  ]},
+  "radius": {"tokens": [
+    {"name": "radius-sm", "value": "4px", "usage": "Przyciski w wariancie A, dolne narożniki łukowych kadrów."},
+    {"name": "radius-md", "value": "12px", "usage": "Pola formularza; przyciski w wariancie B."},
+    {"name": "radius-lg", "value": "28px", "usage": "Karty, formularz, kadry zdjęć w wariancie B."},
+    {"name": "radius-pill", "value": "999px", "usage": "Filtry galerii, przyciski w wariancie C, górne łuki kadrów w wariancie A."}
+  ]},
+  "shadow": {"tokens": [
+    {"name": "shadow-soft", "value": "0 18px 40px rgba(38, 53, 68, 0.10)", "usage": "Jedyny cień: karta formularza i powiększone zdjęcie."}
+  ]}
+}

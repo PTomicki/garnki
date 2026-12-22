@@ -1,0 +1,433 @@
+﻿<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <title>
+      Strona główna
+    </title>
+    <script src="./support.js">
+    </script>
+  </head>
+  <body>
+    <x-dc>
+      <helmet>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Work+Sans:wght@400;500&display=swap">
+        <style>
+          body{margin:0;background:#faf6ef}
+          a{color:#3b2b22}a:hover{color:#3b2b22}
+          .u{text-decoration:underline;text-decoration-color:rgba(59,43,34,.3);text-underline-offset:6px;text-decoration-thickness:1px;transition:text-decoration-color .3s ease}.u:hover{text-decoration-color:#3b2b22}
+          .nav a{transition:color .3s ease}.nav a:hover{color:#3b2b22 !important}
+          .btn{transition:background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease}
+          .btn-p:hover{background:#2a1e17 !important;box-shadow:0 10px 24px -12px rgba(59,43,34,.6)}
+          .btn-s:hover{background:#3b2b22 !important;color:#ffffff !important}
+          .frame{overflow:hidden;box-shadow:0 30px 60px -32px rgba(59, 43, 34, 0.32), 0 2px 6px rgba(59, 43, 34, 0.05);transition:box-shadow .6s ease}
+          .frame img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+          .work:hover .frame{box-shadow:0 40px 70px -34px rgba(59,43,34,.42),0 2px 6px rgba(59,43,34,.06)}
+          .work:hover .frame img{transform:scale(1.035)}
+          .field{transition:border-color .3s ease,box-shadow .3s ease}.field:focus{outline:none;border-color:#3b2b22;box-shadow:0 0 0 3px rgba(59,43,34,.12)}
+          .top{position:relative;z-index:3}
+          .track{scrollbar-width:none;padding-inline:35% !important}.track::-webkit-scrollbar{display:none}.track:focus-visible,.cb:focus-visible{outline:2px solid #3b2b22;outline-offset:4px}
+          @media (max-width:900px){.track{padding-inline:11% !important}}
+          .cb{transition:background-color .3s ease}.cb:hover{background:#3b2b22 !important}.cb:hover path{stroke:#ffffff}
+          @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+          .in{animation:fade 1.1s cubic-bezier(.2,.7,.2,1) both}.in2{animation:fade 1.1s cubic-bezier(.2,.7,.2,1) .2s both}
+          @keyframes zoom{from{transform:scale(1.07)}to{transform:scale(1)}}.bandimg{animation:zoom 2.2s cubic-bezier(.2,.7,.2,1) both}
+          @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+          .r1{animation:rise 1s cubic-bezier(.2,.7,.2,1) .35s both}.r2{animation:rise 1s cubic-bezier(.2,.7,.2,1) .55s both}.r3{animation:rise 1s cubic-bezier(.2,.7,.2,1) .75s both}
+          @keyframes cue{0%{transform:translateY(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateY(36px);opacity:0}}.cue{animation:cue 2.4s ease-in-out infinite}
+          @supports (animation-timeline: scroll()){
+          @keyframes hdr{from{background:rgba(250,246,239,0);box-shadow:0 1px 0 rgba(59,43,34,0);padding-top:32px;padding-bottom:32px}to{background:rgba(250,246,239,.94);box-shadow:0 1px 0 rgba(59,43,34,.10);padding-top:16px;padding-bottom:16px}}
+          .hdr{animation:hdr linear both;animation-timeline:scroll();animation-range:0 220px}
+          @keyframes drift{from{transform:translateY(0)}to{transform:translateY(90px)}}.bandwrap{animation:drift linear both;animation-timeline:scroll();animation-range:0 640px}
+          @keyframes mk{from{width:26px;height:46px}to{width:20px;height:36px}}.mk{animation:mk linear both;animation-timeline:scroll();animation-range:0 220px}
+          @media (max-width: 900px){.slide{flex-basis:78% !important}}
+          @media (max-width: 900px){.lname{font-size:19px !important;line-height:23px !important}.hm{display:none !important}.band{height:520px !important}.bandtitle{font-size:42px !important;line-height:46px !important}}
+          @media (max-width: 900px){.g>*{grid-column:1 / -1 !important}.pad{padding-left:24px !important;padding-right:24px !important}}
+          @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+        </style>
+      </helmet>
+      <div id="top" style="position: relative; overflow-x: clip; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; color: #3b2b22; background: #faf6ef">
+        <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; mix-blend-mode: multiply">
+          <filter id="paperFine">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch">
+            </feTurbulence>
+            <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.28  0 0 0 0.075 0">
+            </feColorMatrix>
+          </filter>
+          <filter id="paperFiber">
+            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.035" numOctaves="2" seed="7">
+            </feTurbulence>
+            <feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0.06 -0.012">
+            </feColorMatrix>
+          </filter>
+          <rect width="100%" height="100%" filter="url(#paperFine)">
+          </rect>
+          <rect width="100%" height="100%" filter="url(#paperFiber)">
+          </rect>
+        </svg>
+        <header class="hdr" style="position: sticky; top: 0; z-index: 20; padding-top: 32px; padding-bottom: 32px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px)">
+          <div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px 48px; flex-wrap: wrap">
+            <a href="strona-glowna.dc.html" aria-label="Krystyna Czaplińska-Rybaczek — strona główna" style="display: flex; align-items: center; gap: 14px; text-decoration: none"><svg class="mk" aria-hidden="true" viewBox="218 76 330 588" style="flex: none; width: 26px; height: 46px"><path fill="#9F4932" fill-rule="evenodd" d="M354 127 C352 102 451 78 469 95 C481 106 438 137 432 185 C425 243 474 261 501 314 C541 391 530 460 470 622 C462 642 459 649 431 653 C399 658 328 658 308 649 C297 645 292 639 286 624 Q263 568 249 518 C273 562 340 592 407 595 Q302 576 246 506 Q235 467 231 436 C249 514 348 562 404 566 C338 550 249 489 229 418 C220 322 276 276 317 233 C346 201 353 171 354 127Z M369 123 C370 113 447 93 456 102 C463 112 366 136 369 123Z"></path></svg><span style="display: flex; flex-direction: column"><span class="lname" style="font-family: Newsreader, Georgia, serif; font-size: 24px; line-height: 28px; letter-spacing: -0.005em; color: #3b2b22">Krystyna Czaplińska-Rybaczek</span><span style="margin-top: 3px; font-size: 13px; line-height: 18px; letter-spacing: 0.08em; color: #6b5748">ceramika · [Miasto]</span></span></a>
+            <div style="display: flex; align-items: center; gap: 48px; flex-wrap: wrap">
+              <nav class="nav" aria-label="Menu">
+                <ul style="display: flex; flex-wrap: wrap; gap: 8px 40px; list-style: none; margin: 0; padding: 0">
+                  <li>
+                    <a href="strona-glowna.dc.html" aria-current="page" style="font-size: 15px; letter-spacing: 0.02em; color: #3b2b22; text-decoration: none; padding: 10px 0; border-bottom: 1px solid #3b2b22">Strona główna</a>
+                  </li>
+                  <li>
+                    <a href="o-mnie.dc.html" style="font-size: 15px; letter-spacing: 0.02em; color: #6b5748; text-decoration: none; padding: 10px 0">O mnie</a>
+                  </li>
+                  <li>
+                    <a href="galeria.dc.html" style="font-size: 15px; letter-spacing: 0.02em; color: #6b5748; text-decoration: none; padding: 10px 0">Galeria</a>
+                  </li>
+                  <li>
+                    <a href="kontakt.dc.html" style="font-size: 15px; letter-spacing: 0.02em; color: #6b5748; text-decoration: none; padding: 10px 0">Kontakt</a>
+                  </li>
+                </ul>
+              </nav>
+              <span class="hm"><a class="btn btn-s" href="kontakt.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 6px; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; text-decoration: none; background: transparent; color: #3b2b22; border: 1px solid rgba(59, 43, 34, 0.45); min-height: 44px; padding: 0 22px; font-size: 14px">Napisz do mnie</a></span>
+            </div>
+          </div>
+        </header>
+        <div class="band" style="position: relative; height: 640px; margin-top: -110px; overflow: hidden; background: #f3ece2">
+          <div class="bandwrap" aria-hidden="true" style="position: absolute; inset: -60px 0 0 0">
+            <img class="bandimg" src="../zdjecia/kolo-dzwon.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; filter: saturate(0.78)">
+          </div>
+          <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(250, 246, 239, 0.94) 0%, rgba(250, 246, 239, 0.62) 40%, rgba(250, 246, 239, 0.12) 72%, rgba(250, 246, 239, 0.3) 100%), linear-gradient(180deg, rgba(250, 246, 239, 0.55) 0%, rgba(250, 246, 239, 0) 28%, rgba(250, 246, 239, 0) 72%, #faf6ef 100%)">
+          </div>
+          <div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 88px">
+            <p class="r1" style="margin: 0 0 16px; font-size: 15px; letter-spacing: 0.04em; color: #9F4932">
+              Pracownia ceramiki · [Miasto]
+            </p>
+            <p class="r2 bandtitle" style="margin: 0; max-width: 660px; font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: 64px; line-height: 68px; letter-spacing: -0.016em; color: #3b2b22">
+              Glina, woda i&nbsp;koło garncarskie
+            </p>
+            <div class="r3 hm" aria-hidden="true" style="position: absolute; right: 80px; bottom: 88px; display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 13px; letter-spacing: 0.08em; color: #6b5748">
+              <span>przewiń</span><span style="position: relative; width: 1px; height: 48px; background: rgba(59, 43, 34, 0.2); overflow: hidden"><span class="cue" style="position: absolute; left: 0; top: 0; width: 1px; height: 12px; background: #9F4932"></span></span>
+            </div>
+          </div>
+        </div>
+        <section class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; padding-top: 104px; padding-bottom: 144px">
+          <div class="g" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 56px; align-items: center">
+            <div style="grid-column: 1 / span 6; display: flex; flex-direction: column; gap: 24px">
+              <h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 56px; line-height: 62px; letter-spacing: -0.018em; color: #3b2b22">
+                Naczynia z kamionki i porcelany, toczone ręcznie w&nbsp;[Miasto]
+              </h1>
+              <p style="margin: 0; max-width: 540px; font-size: 18px; line-height: 30px; color: #3b2b22">
+                Nazywam się Krystyna Czaplińska-Rybaczek. Ceramiki nauczyłam się po sześćdziesiątce i od tamtej pory pracownia jest moim ulubionym miejscem.
+              </p>
+              <p style="margin: 0; max-width: 540px; font-size: 18px; line-height: 30px; color: #6b5748">
+                Tworzę misy, dzbany i wazony w krótkich seriach, ze szkliwami, które przygotowuję sama.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px">
+                <a class="btn btn-p" href="galeria.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 6px; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; text-decoration: none; background: #3b2b22; color: #ffffff; border: 1px solid #3b2b22">Zobacz prace</a><a class="btn btn-s" href="o-mnie.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 6px; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; text-decoration: none; background: transparent; color: #3b2b22; border: 1px solid rgba(59, 43, 34, 0.45)">Więcej o mnie</a>
+              </div>
+            </div>
+            <figure style="grid-column: 8 / span 5; margin: 0">
+              <div data-picture-slot class="top" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 3px; background: #f3e1dc; color: #6b5748; font-size: 15px; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box; box-shadow: 0 30px 60px -32px rgba(59, 43, 34, 0.32), 0 2px 6px rgba(59, 43, 34, 0.05)">
+                Zdjęcie pani Krysi
+              </div>
+              <figcaption style="margin-top: 16px; font-size: 14px; line-height: 22px; color: #6b5748">
+                Krystyna Czaplińska-Rybaczek w pracowni
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; padding-bottom: 144px">
+          <div class="g" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 24px; align-items: end; padding-top: 40px; border-top: 1px solid #e4d9cb; margin-bottom: 56px">
+            <h2 style="grid-column: 1 / span 6; margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 42px; line-height: 48px; letter-spacing: -0.012em; color: #3b2b22">
+              Wybrane prace
+            </h2>
+            <p style="grid-column: 8 / span 3; margin: 0; font-size: 17px; line-height: 29px; color: #6b5748">
+              Kilka prac z ostatnich miesięcy. Każda powstała w jednym lub kilku egzemplarzach.
+            </p>
+            <p style="grid-column: 11 / span 2; margin: 0; justify-self: end">
+              <a class="u" href="galeria.dc.html" style="font-size: 15px; color: #3b2b22">Wszystkie prace</a>
+            </p>
+          </div>
+          <div class="track" ref="{{setTrack}}" onScroll="{{onScroll}}" onKeyDown="{{onKey}}" tabIndex="0" role="region" aria-roledescription="karuzela" aria-label="Wybrane prace" style="display: flex; gap: 32px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 4px 0 36px">
+            <!-- auto:wybrane start -->
+<figure class="slide work" data-slide="1" aria-label="Praca 1 z 4" style="flex: 0 0 30%; margin: 0; scroll-snap-align: center"><div class="frame top" style="border-radius: 3px; background: #f3ece2"><img src="../zdjecia/wybrane%20zdj%C4%99cia/dzban.jpg" alt="Dzban" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover"></div><figcaption style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 20px; padding-top: 14px; border-top: 1px solid #e4d9cb"><span><span style="display: block; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 28px; color: #3b2b22">Dzban</span></span></figcaption></figure>
+<figure class="slide work" data-slide="1" aria-label="Praca 2 z 4" style="flex: 0 0 30%; margin: 0; scroll-snap-align: center"><div class="frame top" style="border-radius: 3px; background: #f3ece2"><img src="../zdjecia/wybrane%20zdj%C4%99cia/misa-zatoka.jpg" alt="Misa zatoka" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover"></div><figcaption style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 20px; padding-top: 14px; border-top: 1px solid #e4d9cb"><span><span style="display: block; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 28px; color: #3b2b22">Misa zatoka</span></span></figcaption></figure>
+<figure class="slide work" data-slide="1" aria-label="Praca 3 z 4" style="flex: 0 0 30%; margin: 0; scroll-snap-align: center"><div class="frame top" style="border-radius: 3px; background: #f3ece2"><img src="../zdjecia/wybrane%20zdj%C4%99cia/miseczki.jpg" alt="Miseczki" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover"></div><figcaption style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 20px; padding-top: 14px; border-top: 1px solid #e4d9cb"><span><span style="display: block; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 28px; color: #3b2b22">Miseczki</span></span></figcaption></figure>
+<figure class="slide work" data-slide="1" aria-label="Praca 4 z 4" style="flex: 0 0 30%; margin: 0; scroll-snap-align: center"><div class="frame top" style="border-radius: 3px; background: #f3ece2"><img src="../zdjecia/wybrane%20zdj%C4%99cia/wazon-mgla.jpg" alt="Wazon mgla" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover"></div><figcaption style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 20px; padding-top: 14px; border-top: 1px solid #e4d9cb"><span><span style="display: block; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 28px; color: #3b2b22">Wazon mgla</span></span></figcaption></figure>
+<!-- auto:wybrane end -->
+          </div>
+          <div style="display: flex; align-items: center; gap: 20px; margin-top: 12px">
+            <span aria-live="polite" data-counter style="flex: none; width: 56px; font-size: 14px; letter-spacing: 0.04em; color: #3b2b22">{{counter}}</span>
+            <div aria-hidden="true" style="flex: 1; height: 1px; background: #e4d9cb; position: relative">
+              <div data-progress style="position: absolute; left: 0; top: 0; height: 1px; width: {{progress}}; background: #3b2b22; transition: width .4s ease">
+              </div>
+            </div>
+            <button type="button" class="cb" data-prev aria-label="Poprzednia praca" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid rgba(59, 43, 34, 0.4); border-radius: 6px; cursor: pointer">
+              <svg aria-hidden="true" width="10" height="16" viewBox="0 0 10 16">
+                <path d="M8 2L2 8l6 6" fill="none" stroke="#3b2b22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                </path>
+              </svg>
+            </button>
+            <button type="button" class="cb" data-next aria-label="Następna praca" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid rgba(59, 43, 34, 0.4); border-radius: 6px; cursor: pointer">
+              <svg aria-hidden="true" width="10" height="16" viewBox="0 0 10 16">
+                <path d="M2 2l6 6-6 6" fill="none" stroke="#3b2b22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                </path>
+              </svg>
+            </button>
+          </div>
+        </section>
+        <section style="background: radial-gradient(120% 90% at 15% 0%, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 55%), linear-gradient(180deg, #f8ece8 0%, #f3e1dc 100%); border-top: 1px solid rgba(59, 43, 34, 0.06); border-bottom: 1px solid rgba(59, 43, 34, 0.06)">
+          <div class="g pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 48px; align-items: center; padding-top: 136px; padding-bottom: 136px">
+            <div style="grid-column: 1 / span 5">
+              <div class="frame top" style="border-radius: 3px; background: #f3ece2">
+                <img src="../zdjecia/dlonie-cylinder.jpg" alt="Dłonie wyciągające ścianki naczynia na kole garncarskim" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 58%">
+              </div>
+            </div>
+            <div style="grid-column: 7 / span 6; display: flex; flex-direction: column; gap: 28px">
+              <h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 42px; line-height: 48px; letter-spacing: -0.012em; color: #3b2b22">
+                O mnie
+              </h2>
+              <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: 26px; line-height: 38px; letter-spacing: -0.005em; color: #3b2b22">
+                Ceramiki nauczyłam się po sześćdziesiątce. Zaczęło się od zajęć w domu kultury, a dziś pracownia jest moim ulubionym miejscem.
+              </p>
+              <p style="margin: 0; font-size: 17px; line-height: 29px; color: #6b5748">
+                Najbardziej lubię toczenie i szkliwienie. Kolory moich prac biorą się z wody, nieba i ogrodów, które pamiętam z dzieciństwa. Każde otwarcie pieca jest dla mnie małym świętem.
+              </p>
+              <div style="margin-top: 8px">
+                <a class="btn btn-s" href="o-mnie.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 6px; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; text-decoration: none; background: transparent; color: #3b2b22; border: 1px solid rgba(59, 43, 34, 0.45)">Przeczytaj całą historię</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; padding-top: 144px; padding-bottom: 144px">
+          <div class="g" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 24px; align-items: end; padding-top: 40px; border-top: 1px solid #e4d9cb; margin-bottom: 56px">
+            <h2 style="grid-column: 1 / span 6; margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 42px; line-height: 48px; letter-spacing: -0.012em; color: #3b2b22">
+              Z pracowni
+            </h2>
+            <p style="grid-column: 8 / span 5; margin: 0; font-size: 17px; line-height: 29px; color: #6b5748">
+              Toczenie, suszenie, dwa wypały i szkliwienie. Jedno naczynie powstaje zwykle kilka tygodni.
+            </p>
+          </div>
+          <div class="g" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 48px; align-items: end">
+            <figure class="work" style="grid-column: 1 / span 8; margin: 0">
+              <div class="frame top" style="border-radius: 3px; background: #f3ece2">
+                <img src="../zdjecia/przy-stole.jpg" alt="Praca nad misą przy stole w pracowni" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 55%">
+              </div>
+              <figcaption style="margin-top: 16px; font-size: 14px; line-height: 22px; color: #6b5748">
+                Wykańczanie misy przed pierwszym wypałem
+              </figcaption>
+            </figure>
+            <figure class="work" style="grid-column: 9 / span 4; margin: 0">
+              <div class="frame top" style="border-radius: 3px; background: #f3ece2">
+                <img src="../zdjecia/kubek-z-gory.jpg" alt="Dłonie wokół kubka na kole garncarskim, widok z góry" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%">
+              </div>
+              <figcaption style="margin-top: 16px; font-size: 14px; line-height: 22px; color: #6b5748">
+                Toczenie kubka na kole
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section style="background: radial-gradient(110% 90% at 85% 0%, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 55%), linear-gradient(180deg, #e9f0f2 0%, #dee8ec 100%); border-top: 1px solid rgba(59, 43, 34, 0.06)">
+          <div class="g pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 56px; padding-top: 136px; padding-bottom: 136px">
+            <div style="grid-column: 1 / span 5; display: flex; flex-direction: column; gap: 28px">
+              <h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 42px; line-height: 48px; letter-spacing: -0.012em; color: #3b2b22">
+                Kontakt
+              </h2>
+              <p style="margin: 0; font-size: 17px; line-height: 29px; color: #6b5748">
+                Chętnie odpowiem na pytania o prace, zamówienia i wizytę w pracowni.
+              </p>
+              <dl style="margin: 8px 0 0; border-top: 1px solid rgba(59, 43, 34, 0.14)">
+                <div style="display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(59, 43, 34, 0.14)">
+                  <dt style="font-size: 13px; letter-spacing: 0.04em; color: #6b5748; padding-top: 4px">
+                    E-mail
+                  </dt>
+                  <dd style="margin: 0; font-size: 18px; line-height: 28px; color: #3b2b22">
+                    imie.nazwisko@poczta.pl
+                  </dd>
+                </div>
+                <div style="display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(59, 43, 34, 0.14)">
+                  <dt style="font-size: 13px; letter-spacing: 0.04em; color: #6b5748; padding-top: 4px">
+                    Telefon
+                  </dt>
+                  <dd style="margin: 0; font-size: 18px; line-height: 28px; color: #3b2b22">
+                    +48 [numer telefonu]
+                  </dd>
+                </div>
+                <div style="display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(59, 43, 34, 0.14)">
+                  <dt style="font-size: 13px; letter-spacing: 0.04em; color: #6b5748; padding-top: 4px">
+                    Instagram
+                  </dt>
+                  <dd style="margin: 0; font-size: 18px; line-height: 28px; color: #3b2b22">
+                    @[nazwa profilu]
+                  </dd>
+                </div>
+                <div style="display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(59, 43, 34, 0.14)">
+                  <dt style="font-size: 13px; letter-spacing: 0.04em; color: #6b5748; padding-top: 4px">
+                    Pracownia
+                  </dt>
+                  <dd style="margin: 0; font-size: 18px; line-height: 28px; color: #3b2b22">
+                    [Miasto], wizyty po umówieniu
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <form class="top" style="grid-column: 7 / span 6; margin: 0; padding: 48px; background: rgba(255, 253, 249, 0.72); border: 1px solid rgba(59, 43, 34, 0.08); border-radius: 8px; box-shadow: 0 30px 60px -36px rgba(59, 43, 34, 0.3); display: flex; flex-direction: column; gap: 24px">
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+                <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #3b2b22">Imię i nazwisko<input class="field" type="text" autocomplete="name" style="font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 26px; color: #3b2b22; background: #fffdf9; border: 1px solid #a08f80; border-radius: 6px; padding: 12px 16px"></label><label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #3b2b22">E-mail<input class="field" type="email" autocomplete="email" style="font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 26px; color: #3b2b22; background: #fffdf9; border: 1px solid #a08f80; border-radius: 6px; padding: 12px 16px"></label>
+              </div>
+              <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #3b2b22">Temat<input class="field" type="text" style="font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 26px; color: #3b2b22; background: #fffdf9; border: 1px solid #a08f80; border-radius: 6px; padding: 12px 16px"></label><label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500; color: #3b2b22">Wiadomość<textarea class="field" rows="5" style="font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 26px; color: #3b2b22; background: #fffdf9; border: 1px solid #a08f80; border-radius: 6px; padding: 12px 16px; resize: vertical"></textarea></label>
+              <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; padding-top: 8px">
+                <span style="font-size: 14px; line-height: 22px; color: #6b5748">Odpowiadam zwykle w ciągu kilku dni.</span>
+                <button type="button" class="btn btn-p" style="min-height: 50px; padding: 0 32px; background: #3b2b22; color: #ffffff; border: 1px solid #3b2b22; border-radius: 6px; font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; cursor: pointer">
+                  Wyślij wiadomość
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+        <footer class="pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; padding-top: 80px; padding-bottom: 40px">
+          <div class="g" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 40px; padding-bottom: 56px">
+            <div style="grid-column: 1 / span 4">
+              <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 26px; line-height: 32px; color: #3b2b22">
+                Krystyna Czaplińska-Rybaczek
+              </p>
+              <p style="margin: 8px 0 0; font-size: 15px; line-height: 24px; color: #6b5748">
+                Ceramika toczona ręcznie: misy, dzbany i wazony w krótkich seriach, ze szkliwami przygotowywanymi w pracowni w [Miasto].
+              </p>
+            </div>
+            <div style="grid-column: 7 / span 3">
+              <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.04em; color: #6b5748">
+                Strona
+              </p>
+              <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+                <li>
+                  <a class="u" href="strona-glowna.dc.html">Strona główna</a>
+                </li>
+                <li>
+                  <a class="u" href="o-mnie.dc.html">O mnie</a>
+                </li>
+                <li>
+                  <a class="u" href="galeria.dc.html">Galeria</a>
+                </li>
+                <li>
+                  <a class="u" href="kontakt.dc.html">Kontakt</a>
+                </li>
+              </ul>
+            </div>
+            <div style="grid-column: 10 / span 3">
+              <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.04em; color: #6b5748">
+                Kontakt
+              </p>
+              <p style="margin: 0; font-size: 15px; line-height: 26px; color: #3b2b22">
+                <a class="u" href="mailto:imie.nazwisko@poczta.pl">imie.nazwisko@poczta.pl</a>
+                <br>
+                +48 [numer telefonu]
+                <br>
+                Instagram: <a class="u" href="#">@[nazwa profilu]</a>
+              </p>
+            </div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; padding-top: 24px; border-top: 1px solid #e4d9cb; font-size: 14px; color: #6b5748">
+            <span>© 2026 Krystyna Czaplińska-Rybaczek. Wszystkie prawa zastrzeżone.</span><a class="u" href="#top" style="color: #6b5748">Do góry</a>
+          </div>
+        </footer>
+      </div>
+    </x-dc>
+    <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
+      const SLIDES = [
+        { file: 'misa-zatoka.jpg', alt: 'Dwie białe patery na nóżkach na drewnianej półce', title: 'Patery „Zatoka”', meta: 'kamionka, szkliwo matowe', year: '2026' },
+        { file: 'wazon-mgla.jpg', alt: 'Trzy wazony z niebarwionej gliny na półce', title: 'Wazony „Mgła”', meta: 'kamionka, szkliwo własne', year: '2026' },
+        { file: 'kubek-poranek.jpg', alt: 'Dwa kubki z niebarwionej gliny na półce', title: 'Kubki „Poranek”', meta: 'porcelana', year: '2025' },
+        { file: 'dzban.jpg', alt: 'Dwa dzbanki o miękkich, wgniecionych kształtach', title: 'Dzbanki „Wspomnienie lata”', meta: 'kamionka', year: '2026' },
+        { file: 'miseczki.jpg', alt: 'Dwie miseczki na stopkach', title: 'Miseczki „Pąk”', meta: 'porcelana, komplet czterech', year: '2026' }
+      ];
+      class Component extends DCLogic {
+        state = { i: 0 };
+        step() {
+          const el = this.track;
+          const s = el && el.querySelector('[data-slide]');
+          return s ? s.getBoundingClientRect().width + 32 : 0;
+        }
+        go(d) {
+          const el = this.track, w = this.step();
+          if (!el || !w) return;
+          const target = Math.max(0, Math.min(SLIDES.length - 1, this.state.i + d));
+          el.scrollTo({ left: target * w });
+          this.setState({ i: target });
+        }
+        renderVals() {
+          const n = SLIDES.length, i = this.state.i;
+          return {
+            slides: SLIDES.map((s, k) => ({ ...s, src: '../zdjecia/' + s.file, label: 'Praca ' + (k + 1) + ' z ' + n })),
+            counter: (i + 1) + ' / ' + n,
+            progress: ((i + 1) / n * 100).toFixed(2) + '%',
+            setTrack: (el) => { this.track = el; },
+            onScroll: () => {
+              const el = this.track, w = this.step();
+              if (!el || !w) return;
+              const k = Math.max(0, Math.min(n - 1, Math.round(el.scrollLeft / w)));
+              if (k !== this.state.i) this.setState({ i: k });
+            },
+            onKey: (e) => {
+              if (e.key === 'ArrowLeft') { e.preventDefault(); this.go(-1); }
+              else if (e.key === 'ArrowRight') { e.preventDefault(); this.go(1); }
+            },
+            prev: () => this.go(-1),
+            next: () => this.go(1)
+          };
+        }
+      }
+    </script>
+    <script>
+      (function(){
+        if (window.DCLogic) return;
+        var track = document.querySelector('.track');
+        if (!track) return;
+        var slides = track.querySelectorAll('.slide');
+        var n = slides.length;
+        if (!n) return;
+        var counter = document.querySelector('[data-counter]');
+        var progress = document.querySelector('[data-progress]');
+        var prev = document.querySelector('[data-prev]');
+        var next = document.querySelector('[data-next]');
+        var idx = 0;
+        var syncing = false;
+        function step(){ return slides[0] ? slides[0].getBoundingClientRect().width + 32 : 0; }
+        function render(){
+          if (counter) counter.textContent = (idx + 1) + ' / ' + n;
+          if (progress) progress.style.width = ((idx + 1) / n * 100).toFixed(2) + '%';
+        }
+        function scrollTo(i){
+          syncing = true;
+          var s = slides[i];
+          var target = s ? (s.offsetLeft + s.offsetWidth / 2 - track.clientWidth / 2) : 0;
+          target = Math.max(0, Math.min(track.scrollWidth - track.clientWidth, target));
+          track.scrollTo({ left: target, behavior: 'smooth' });
+          setTimeout(function(){ syncing = false; }, 600);
+        }
+        function go(d){
+          var i = ((idx + d) % n + n) % n;
+          if (i === idx) return;
+          idx = i;
+          scrollTo(idx);
+          render();
+        }
+        if (prev) prev.addEventListener('click', function(){ go(-1); });
+        if (next) next.addEventListener('click', function(){ go(1); });
+        track.addEventListener('scroll', function(){
+          if (syncing) return;
+          var centerX = track.scrollLeft + track.clientWidth / 2;
+          var closest = 0, minDist = Infinity;
+          for (var k = 0; k < n; k++){
+            var sc = slides[k].offsetLeft + slides[k].offsetWidth / 2;
+            var d = Math.abs(sc - centerX);
+            if (d < minDist){ minDist = d; closest = k; }
+          }
+          if (closest !== idx){ idx = closest; render(); }
+        });
+        track.addEventListener('keydown', function(e){
+          if (e.key === 'ArrowLeft'){ e.preventDefault(); go(-1); }
+          else if (e.key === 'ArrowRight'){ e.preventDefault(); go(1); }
+        });
+        render();
+      })();
+    </script>
+  </body>
+</html>
